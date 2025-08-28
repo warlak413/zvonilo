@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+README.md
+.env
+.railway
+dist
+build
+.DS_Store
+Thumbs.db
+logs
+*.log
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
